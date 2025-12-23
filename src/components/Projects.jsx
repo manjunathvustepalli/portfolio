@@ -24,6 +24,12 @@ export const projects = [
     url: "https://khoros.com/",
     image: "projects/Khroros.png",
     description: "Software Engineer 2",
+  },
+  {
+    title: "University",
+    url: "https://www.university.edu/",
+    image: "projects/University.png",
+    description: "Student",
   }
 ];
 
